@@ -44,6 +44,9 @@ The code includes:
 - Line plot for both projects
 - Mean lines
 - Bar chart comparing standard deviation
+<img width="860" height="688" alt="image" src="https://github.com/user-attachments/assets/321574da-146f-44fe-9a06-90fbe0b22d09" />
+<img width="869" height="488" alt="image" src="https://github.com/user-attachments/assets/822beab9-8ff8-4ccf-8eea-319c08f9f8f6" />
+
 
 ---
 
